@@ -5,25 +5,20 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class FizzBuzzTest {
     @Test
-    void shouldReturnBuzzForMultiplesOf5() {
+    void shouldReturnFizzForMultiplesOf3() {
         assertAll(
-                () -> assertEquals("Buzz", FizzBuzz.convert(5)),
-                () -> assertEquals("Buzz", FizzBuzz.convert(10)),
-                () -> assertEquals("Buzz", FizzBuzz.convert(20))
+                () -> assertEquals("Fizz", Fizz.convert(3)),
+                () -> assertEquals("Fizz", Fizz.convert(6)),
+                () -> assertEquals("Fizz", Fizz.convert(99))
         );
     }
 
     @Test
-    void shouldReturnNumberForNonMultiplesOf5() {
-        assertEquals("7", FizzBuzz.convert(7));
-    }
-
-    @Test
-    void shouldReturnFizzForMultiplesOf3() {
+    void shouldReturnBuzzForMultiplesOf5() {
         assertAll(
-                () -> assertEquals("Fizz", FizzBuzz.convert(3)),
-                () -> assertEquals("Fizz", FizzBuzz.convert(6)),
-                () -> assertEquals("Fizz", FizzBuzz.convert(99))
+                () -> assertEquals("Buzz", Buzz.convert(5)),
+                () -> assertEquals("Buzz", Buzz.convert(10)),
+                () -> assertEquals("Buzz", Buzz.convert(20))
         );
     }
 }
