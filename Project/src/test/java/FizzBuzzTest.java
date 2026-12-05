@@ -17,4 +17,13 @@ class FizzBuzzTest {
     void shouldReturnNumberForNonMultiplesOf5() {
         assertEquals("7", FizzBuzz.convert(7));
     }
+
+    @Test
+    void shouldReturnFizzForMultiplesOf3() {
+        assertAll(
+                () -> assertEquals("Fizz", FizzBuzz.convert(3)),
+                () -> assertEquals("Fizz", FizzBuzz.convert(6)),
+                () -> assertEquals("Fizz", FizzBuzz.convert(99))
+        );
+    }
 }
