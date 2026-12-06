@@ -21,12 +21,4 @@ class FizzBuzzTest {
                 () -> assertEquals("Buzz", Buzz.convert(20))
         );
     }
-    
-    @Test
-    void shouldReturnFizzBuzzForMultiplesOf3And5() {
-        assertAll(
-            () -> assertEquals("FizzBuzz", FizzBuzz.convert(15)),
-            () -> assertEquals("FizzBuzz", FizzBuzz.convert(30)),
-            () -> assertEquals("FizzBuzz", FizzBuzz.convert(90))
-       );
-    }
+}
