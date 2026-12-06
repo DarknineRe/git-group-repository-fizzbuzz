@@ -30,3 +30,13 @@ class FizzBuzzTest {
             () -> assertEquals("FizzBuzz", FizzBuzz.convert(90))
        );
     }
+
+    @Test
+    void shouldReturnMainFizzBuzzValues() {
+        assertAll(
+            () -> assertEquals("FizzBuzz", Main.convert(15)),
+            () -> assertEquals("Fizz", Main.convert(3)),
+            () -> assertEquals("Buzz", Main.convert(5))
+        );
+    }
+ }
