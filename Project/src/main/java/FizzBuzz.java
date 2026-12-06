@@ -1,10 +1,10 @@
 public class FizzBuzz {
 
-    private static final String FIZZ = "Fizz";
+    private static final String FIZZ_BUZZ = "FizzBuzz";
 
     public static String convert(int number) {
-        if (isMultipleOf(number, 3)) {
-            return FIZZ;
+        if (isMultipleOf(number, 15)) {
+            return FIZZ_BUZZ;
         }
         return String.valueOf(number);
     }
@@ -12,4 +12,5 @@ public class FizzBuzz {
     private static boolean isMultipleOf(int number, int divisor) {
         return number % divisor == 0;
     }
+    
 }
